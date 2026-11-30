@@ -98,11 +98,11 @@
         {
           "mes": 11,
           "nome": "Novembro",
-          "chamados": 32,
+          "chamados": 33,
           "ferias": 0,
           "diasTrabalhados": 22,
-          "chamadosPorDia": 1.45,
-          "chamadosNorm": 32
+          "chamadosPorDia": 1.5,
+          "chamadosNorm": 33
         }
       ]
     },
@@ -203,11 +203,11 @@
         {
           "mes": 11,
           "nome": "Novembro",
-          "chamados": 90,
+          "chamados": 91,
           "ferias": 0,
           "diasTrabalhados": 22,
-          "chamadosPorDia": 4.09,
-          "chamadosNorm": 90
+          "chamadosPorDia": 4.14,
+          "chamadosNorm": 91
         }
       ]
     },
@@ -308,11 +308,11 @@
         {
           "mes": 11,
           "nome": "Novembro",
-          "chamados": 89,
+          "chamados": 90,
           "ferias": 0,
           "diasTrabalhados": 22,
-          "chamadosPorDia": 4.05,
-          "chamadosNorm": 89
+          "chamadosPorDia": 4.09,
+          "chamadosNorm": 90
         }
       ]
     },
@@ -728,11 +728,11 @@
         {
           "mes": 11,
           "nome": "Novembro",
-          "chamados": 45,
+          "chamados": 46,
           "ferias": 0,
           "diasTrabalhados": 22,
-          "chamadosPorDia": 2.05,
-          "chamadosNorm": 45
+          "chamadosPorDia": 2.09,
+          "chamadosNorm": 46
         }
       ]
     },
@@ -833,14 +833,14 @@
         {
           "mes": 11,
           "nome": "Novembro",
-          "chamados": 56,
+          "chamados": 57,
           "ferias": 0,
           "diasTrabalhados": 22,
-          "chamadosPorDia": 2.55,
-          "chamadosNorm": 56
+          "chamadosPorDia": 2.59,
+          "chamadosNorm": 57
         }
       ]
     }
   ],
-  "atualizado": "27/11/2026 18:08:53"
+  "atualizado": "30/11/2026 09:33:56"
 }
