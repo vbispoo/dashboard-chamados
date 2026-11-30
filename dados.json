@@ -203,11 +203,11 @@
         {
           "mes": 11,
           "nome": "Novembro",
-          "chamados": 93,
+          "chamados": 94,
           "ferias": 0,
           "diasTrabalhados": 22,
-          "chamadosPorDia": 4.23,
-          "chamadosNorm": 93
+          "chamadosPorDia": 4.27,
+          "chamadosNorm": 94
         }
       ]
     },
@@ -842,5 +842,5 @@
       ]
     }
   ],
-  "atualizado": "30/11/2026 13:33:55"
+  "atualizado": "30/11/2026 13:34:55"
 }
