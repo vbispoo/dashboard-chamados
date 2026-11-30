@@ -833,14 +833,14 @@
         {
           "mes": 11,
           "nome": "Novembro",
-          "chamados": 58,
+          "chamados": 59,
           "ferias": 0,
           "diasTrabalhados": 22,
-          "chamadosPorDia": 2.64,
-          "chamadosNorm": 58
+          "chamadosPorDia": 2.68,
+          "chamadosNorm": 59
         }
       ]
     }
   ],
-  "atualizado": "30/11/2026 16:05:53"
+  "atualizado": "30/11/2026 16:06:54"
 }
