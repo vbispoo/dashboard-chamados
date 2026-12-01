@@ -655,6 +655,15 @@
           "diasTrabalhados": 22,
           "chamadosPorDia": 3.55,
           "chamadosNorm": 78
+        },
+        {
+          "mes": 12,
+          "nome": "Dezembro",
+          "chamados": 1,
+          "ferias": 0,
+          "diasTrabalhados": 22,
+          "chamadosPorDia": 0.05,
+          "chamadosNorm": 1
         }
       ]
     },
@@ -887,5 +896,5 @@
       ]
     }
   ],
-  "atualizado": "01/12/2026 15:29:55"
+  "atualizado": "01/12/2026 15:30:58"
 }
