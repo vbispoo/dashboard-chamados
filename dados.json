@@ -212,11 +212,11 @@
         {
           "mes": 12,
           "nome": "Dezembro",
-          "chamados": 1,
+          "chamados": 2,
           "ferias": 0,
           "diasTrabalhados": 22,
-          "chamadosPorDia": 0.05,
-          "chamadosNorm": 1
+          "chamadosPorDia": 0.09,
+          "chamadosNorm": 2
         }
       ]
     },
@@ -760,6 +760,15 @@
           "diasTrabalhados": 22,
           "chamadosPorDia": 2.18,
           "chamadosNorm": 48
+        },
+        {
+          "mes": 12,
+          "nome": "Dezembro",
+          "chamados": 1,
+          "ferias": 0,
+          "diasTrabalhados": 22,
+          "chamadosPorDia": 0.05,
+          "chamadosNorm": 1
         }
       ]
     },
@@ -869,5 +878,5 @@
       ]
     }
   ],
-  "atualizado": "01/12/2026 09:22:54"
+  "atualizado": "01/12/2026 09:23:54"
 }
