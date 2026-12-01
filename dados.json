@@ -896,14 +896,14 @@
         {
           "mes": 12,
           "nome": "Dezembro",
-          "chamados": 7,
+          "chamados": 8,
           "ferias": 0,
           "diasTrabalhados": 22,
-          "chamadosPorDia": 0.32,
-          "chamadosNorm": 7
+          "chamadosPorDia": 0.36,
+          "chamadosNorm": 8
         }
       ]
     }
   ],
-  "atualizado": "01/12/2026 17:24:54"
+  "atualizado": "01/12/2026 17:25:53"
 }
