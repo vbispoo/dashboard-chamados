@@ -905,14 +905,14 @@
         {
           "mes": 12,
           "nome": "Dezembro",
-          "chamados": 14,
+          "chamados": 15,
           "ferias": 0,
           "diasTrabalhados": 22,
-          "chamadosPorDia": 0.64,
-          "chamadosNorm": 14
+          "chamadosPorDia": 0.68,
+          "chamadosNorm": 15
         }
       ]
     }
   ],
-  "atualizado": "03/12/2026 16:41:53"
+  "atualizado": "03/12/2026 16:42:53"
 }
