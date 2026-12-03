@@ -335,11 +335,11 @@
         {
           "mes": 12,
           "nome": "Dezembro",
-          "chamados": 10,
+          "chamados": 11,
           "ferias": 0,
           "diasTrabalhados": 22,
-          "chamadosPorDia": 0.45,
-          "chamadosNorm": 10
+          "chamadosPorDia": 0.5,
+          "chamadosNorm": 11
         }
       ]
     },
@@ -914,5 +914,5 @@
       ]
     }
   ],
-  "atualizado": "03/12/2026 11:44:55"
+  "atualizado": "03/12/2026 11:45:56"
 }
