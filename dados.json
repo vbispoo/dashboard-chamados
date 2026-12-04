@@ -887,11 +887,11 @@
         {
           "mes": 10,
           "nome": "Outubro",
-          "chamados": 52,
+          "chamados": 51,
           "ferias": 0,
           "diasTrabalhados": 22,
-          "chamadosPorDia": 2.36,
-          "chamadosNorm": 52
+          "chamadosPorDia": 2.32,
+          "chamadosNorm": 51
         },
         {
           "mes": 11,
@@ -914,5 +914,5 @@
       ]
     }
   ],
-  "atualizado": "04/12/2026 11:23:58"
+  "atualizado": "04/12/2026 11:24:54"
 }
