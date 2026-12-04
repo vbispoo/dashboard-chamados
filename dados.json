@@ -677,11 +677,11 @@
         {
           "mes": 12,
           "nome": "Dezembro",
-          "chamados": 2,
+          "chamados": 3,
           "ferias": 0,
           "diasTrabalhados": 22,
-          "chamadosPorDia": 0.09,
-          "chamadosNorm": 2
+          "chamadosPorDia": 0.14,
+          "chamadosNorm": 3
         }
       ]
     },
@@ -914,5 +914,5 @@
       ]
     }
   ],
-  "atualizado": "04/12/2026 11:08:53"
+  "atualizado": "04/12/2026 11:09:55"
 }
