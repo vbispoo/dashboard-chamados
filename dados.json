@@ -896,11 +896,11 @@
         {
           "mes": 11,
           "nome": "Novembro",
-          "chamados": 59,
+          "chamados": 58,
           "ferias": 0,
           "diasTrabalhados": 22,
-          "chamadosPorDia": 2.68,
-          "chamadosNorm": 59
+          "chamadosPorDia": 2.64,
+          "chamadosNorm": 58
         },
         {
           "mes": 12,
@@ -914,5 +914,5 @@
       ]
     }
   ],
-  "atualizado": "07/12/2026 10:22:55"
+  "atualizado": "07/12/2026 10:23:54"
 }
